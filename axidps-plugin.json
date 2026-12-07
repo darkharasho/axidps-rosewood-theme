@@ -1,0 +1,12 @@
+{
+  "id": "darkharasho.rosewood-theme",
+  "name": "Rosewood theme",
+  "version": "1.0.0",
+  "author": "darkharasho",
+  "api": 2,
+  "summary": "Deep red with rose highlights",
+  "windows": [],
+  "themes": [
+    "themes/rosewood.json"
+  ]
+}

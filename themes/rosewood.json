@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "rosewood",
+  "label": "Rosewood",
+  "colours": {
+    "bg": "#1a0f12",
+    "bar": "#1a0f12",
+    "raise": "#24151a",
+    "raise-hi": "#2f1c22",
+    "btn": "#2c1a20",
+    "btn-hi": "#3b232b",
+    "line": "#36212a",
+    "line-hi": "#4d2f3a",
+    "text": "#f3e4e6",
+    "title": "#ffd9e0",
+    "dim": "#b0939a",
+    "faint": "#836770",
+    "accent": "#ec6f93",
+    "accent-hi": "#ff9db8",
+    "accent-line": "#6b2a3d",
+    "accent-soft": "rgba(236,111,147,0.14)",
+    "good": "#9fd08a",
+    "bad": "#ff6a5c",
+    "tip": "#0e0809"
+  },
+  "font": "Lato",
+  "titleFont": "Cinzel",
+  "size": 12.5,
+  "corners": 4,
+  "controlCorners": 3,
+  "border": 1,
+  "rowHeight": 21,
+  "titleHeight": 34,
+  "titleBar": "flat",
+  "rows": "fill",
+  "titleSpacing": 0.12,
+  "effects": {
+    "titleSeam": [
+      "#ec6f93",
+      "#3d1822"
+    ]
+  },
+  "nameEdge": false,
+  "meName": "accent-hi",
+  "look": {
+    "opacity": 0.96,
+    "blur": 0
+  }
+}
